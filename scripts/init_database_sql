@@ -1,3 +1,14 @@
+/*
+    Project: Data Warehouse
+
+    Work completed:
+    - Check whether the DataWarehouse database already exists.
+    - Drop it if it exists.
+    - Create a new DataWarehouse database.
+    - Create new schemas for bronze,slver and gold
+*/
+
+
 USE master;
 GO
 
