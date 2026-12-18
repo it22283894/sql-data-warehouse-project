@@ -32,7 +32,7 @@ This project follows the **Medallion Architecture**:
 
 ## 📖 Project Overview
 
-In this project, you will:
+In this project,
 
 - Design a modern data warehouse using **Medallion Architecture**
 - Build complete **ETL pipelines** (Extract → Transform → Load)
