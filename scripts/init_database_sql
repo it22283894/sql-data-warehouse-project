@@ -1,8 +1,18 @@
-use master;
+USE master;
+GO
 
-CREATE DATABASE DataWarehouse;
-USE DataWarehouse;
+--check if there is a database called DataWarehouse if not then create a new one
+IF DB_ID(N'DataWarehouse') IS NOT NULL
+BEGIN
+    ALTER DATABASE [DataWarehouse]
+        SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
 
+    DROP DATABASE [DataWarehouse];
+END;
+GO
+
+CREATE DATABASE [DataWarehouse];
+GO
 --Create seperate schemas for each layer
 CREATE SCHEMA bronze;
 
